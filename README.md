@@ -25,18 +25,18 @@ A statistical analysis project examining 704 episodes of Star Trek (1966–2005)
 <h2>Results:</h2>
 
 <p align="center">
-Min and Max values: <br/>
-<img src="https://i.imgur.com/dNBQzvr.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Linear regression model: <br/>
+<img src="https://i.imgur.com/XFfLl2R.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Subsections of peaks in different periods:  <br/>
-<img src="https://i.imgur.com/Zx6kUMu.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Bechdel test:  <br/>
+<img src="https://i.imgur.com/moHzOjm.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Heat map: <br/>
-<img src="https://i.imgur.com/RllZ88Y.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Homogeneity of regression slopes: <br/>
+<img src="https://i.imgur.com/O6AAN7w.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Daily volatility clusters:  <br/>
-<img src="https://i.imgur.com/Exrd2tO.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Log regression results:  <br/>
+<img src="https://i.imgur.com/J8N6A3J.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
