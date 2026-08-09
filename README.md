@@ -21,6 +21,7 @@ A statistical analysis project examining 704 episodes of Star Trek (1966–2005)
 <h2>Environments Used </h2>
 
 - <b>Windows 11</b>
+- <b>Excel</b>
 
 <h2>Results:</h2>
 
