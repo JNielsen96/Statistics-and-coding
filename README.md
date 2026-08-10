@@ -1,8 +1,8 @@
-<h1> Handling Uncertainty: Distance ladder from universe dataset </h1>
+<h1> Handling Uncertainty: Statistics and coding </h1>
 
 
 <h2>Description</h2>
-A group astrophysics project constructing a full cosmic distance ladder for a simulated ("fictional") universe dataset, built for coursework at the University of Queensland. Using parallax data, variable star light curves, and X-ray flash ("supernova") flux measurements, the analysis chains together multiple distance-estimation techniques to work from local stars out to cosmological scales. Key steps include: parallax-based distance calculation for local stars, Lomb-Scargle periodogram analysis to determine periods of 3,644 variable stars (identifying two distinct period-luminosity populations via sinusoidal light-curve fitting), distance-modulus and inverse-square-law calibration using X-ray flashes as standard candles, DBSCAN clustering to identify 30 galaxy clusters, and linear regression on the velocity-distance relation (with Monte Carlo uncertainty estimation) to derive a Hubble constant of H₀ = 1060.4 km/s/Mpc. Further analysis included galaxy rotation curve fitting to infer a central supermassive black hole and >90% dark matter mass fraction, a χ²-test revealing significant directional anisotropy in galaxy distribution, and a KDTree-based local density analysis and 3D/2D spatial reconstruction of the simulated universe's large-scale structure.
+A statistical analysis project examining 704 episodes of Star Trek (1966–2005) to investigate relationships between IMDB rankings, series, air date, and gender representation both on-screen (Bechdel-Wallace Test) and behind the scenes (female writers, directors, executive producers). The analysis progresses through One-Way and Two-Way ANOVA (with Tukey's HSD post-hoc testing) to compare rankings across series and by writer/director gender, simple linear regression to test for ranking trends over time (with residual diagnostics for normality and homoscedasticity), an ANCOVA testing Female Director against Air Date as a covariate, and logistic regression modelling the odds of an episode passing the Bechdel-Wallace Test based on the gender of its writer, director, and executive producer (with a follow-up model adding year as a predictor). Each result is interpreted in writing, including a discussion of statistical significance vs. effect size, potential bias in the data (recency/self-selection bias in IMDb ratings), and what the findings imply about representation in the franchise over time.
 <br />
 
 
@@ -10,12 +10,11 @@ A group astrophysics project constructing a full cosmic distance ladder for a si
 
 - <b>Python</b> 
 - <b>pandas</b>
-- <b>astropy</b>
+- <b>seaborn (interaction/point plots, regression plots)</b>
 - <b>matplotlib<b>
 - <b>numpy<b>
-- <b>scipy<b>
-- <b>scikit-learn<b>
-- <b>tqdm<b>
+- <b>scipy (statistical diagnostics)<b>
+- <b>statsmodels (OLS regression, ANOVA/ANCOVA, Tukey's HSD, logistic regression)<b>
 
 
 
@@ -23,23 +22,22 @@ A group astrophysics project constructing a full cosmic distance ladder for a si
 
 - <b>Windows 11</b>
 - <b>Excel</b>
-- <b>LaTeX / Overleaf<b>
 
 <h2>Results:</h2>
 
 <p align="center">
-HR diagram: <br/>
-<img src="https://i.imgur.com/pEh1Qhv.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Linear regression model: <br/>
+<img src="https://i.imgur.com/XFfLl2R.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-3D models of galaxies:  <br/>
-<img src="https://i.imgur.com/dGT6J2I.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Bechdel test:  <br/>
+<img src="https://i.imgur.com/moHzOjm.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Galaxy rotation curve: <br/>
-<img src="https://i.imgur.com/KF93yFB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Homogeneity of regression slopes: <br/>
+<img src="https://i.imgur.com/O6AAN7w.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Linear modelling and relationships:  <br/>
-<img src="https://i.imgur.com/PodbwYv.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Log regression results:  <br/>
+<img src="https://i.imgur.com/J8N6A3J.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
